@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="70" x2="1460" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FBF6"/>
+      <stop offset=".52" stop-color="#F0F7F1"/>
+      <stop offset="1" stop-color="#FDF4EB"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="254" y1="152" x2="682" y2="785" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#426E57"/>
+      <stop offset="1" stop-color="#264B3A"/>
+    </linearGradient>
+    <linearGradient id="button" x1="336" y1="584" x2="617" y2="678" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F9675"/>
+      <stop offset="1" stop-color="#367458"/>
+    </linearGradient>
+    <linearGradient id="mic" x1="1107" y1="300" x2="1273" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1A08E"/>
+      <stop offset="1" stop-color="#D97867"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="170" y="100" width="600" height="780" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" rx="48" fill="url(#background)"/>
+  <circle cx="1420" cy="128" r="118" fill="#E4F0E5"/>
+  <circle cx="100" cy="770" r="164" fill="#E8F2E8"/>
+  <circle cx="1460" cy="760" r="94" fill="#F8E8DC"/>
+  <path d="M805 0c-25 139 28 246 141 306M1600 520c-122-13-214 40-260 157" stroke="#D7E8D9" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 16"/>
+
+  <text x="900" y="198" fill="#294A39" font-family="sans-serif" font-size="65" font-weight="700">録音して、文字起こし。</text>
+  <text x="904" y="265" fill="#647A69" font-family="sans-serif" font-size="30">ボタンをタップして、すぐに録音スタート</text>
+
+  <ellipse cx="469" cy="813" rx="254" ry="38" fill="#315B45" opacity=".16" filter="url(#soft-shadow)"/>
+  <rect x="231" y="107" width="485" height="725" rx="68" fill="url(#phone)"/>
+  <rect x="247" y="124" width="453" height="691" rx="55" fill="#FFFDF8"/>
+  <rect x="405" y="139" width="135" height="13" rx="6.5" fill="#B8C8B8"/>
+  <circle cx="562" cy="145" r="7" fill="#B8C8B8"/>
+
+  <text x="294" y="222" fill="#294A39" font-family="sans-serif" font-size="27" font-weight="700">音声文字起こし</text>
+  <circle cx="646" cy="208" r="7" fill="#90B79A"/>
+  <path d="M294 250h359" stroke="#E4EBE3" stroke-width="2"/>
+
+  <rect x="292" y="282" width="363" height="152" rx="25" fill="#F1F7F0"/>
+  <text x="324" y="327" fill="#708276" font-family="sans-serif" font-size="20">録音時間</text>
+  <text x="323" y="393" fill="#345A43" font-family="sans-serif" font-size="54" font-weight="600">00:00:08</text>
+  <circle cx="610" cy="327" r="15" fill="#E98673"/>
+  <circle cx="610" cy="327" r="6" fill="#FFFDF8"/>
+
+  <text x="295" y="486" fill="#526B59" font-family="sans-serif" font-size="19">録音中の音声</text>
+  <rect x="292" y="505" width="363" height="55" rx="17" fill="#F8F8F2"/>
+  <g fill="#78AE88">
+    <rect x="319" y="530" width="7" height="13" rx="3.5"/>
+    <rect x="336" y="519" width="7" height="34" rx="3.5"/>
+    <rect x="353" y="526" width="7" height="20" rx="3.5"/>
+    <rect x="370" y="513" width="7" height="45" rx="3.5"/>
+    <rect x="387" y="523" width="7" height="25" rx="3.5"/>
+    <rect x="404" y="517" width="7" height="37" rx="3.5"/>
+    <rect x="421" y="529" width="7" height="14" rx="3.5"/>
+    <rect x="438" y="514" width="7" height="43" rx="3.5"/>
+    <rect x="455" y="523" width="7" height="25" rx="3.5"/>
+    <rect x="472" y="518" width="7" height="35" rx="3.5"/>
+    <rect x="489" y="527" width="7" height="18" rx="3.5"/>
+    <rect x="506" y="512" width="7" height="47" rx="3.5"/>
+    <rect x="523" y="521" width="7" height="29" rx="3.5"/>
+    <rect x="540" y="528" width="7" height="15" rx="3.5"/>
+    <rect x="557" y="517" width="7" height="37" rx="3.5"/>
+    <rect x="574" y="524" width="7" height="23" rx="3.5"/>
+    <rect x="591" y="530" width="7" height="12" rx="3.5"/>
+    <rect x="608" y="521" width="7" height="28" rx="3.5"/>
+  </g>
+
+  <rect x="292" y="588" width="363" height="88" rx="24" fill="url(#button)"/>
+  <circle cx="347" cy="632" r="21" fill="#E98775"/>
+  <circle cx="347" cy="632" r="8" fill="#FFFDF8"/>
+  <text x="385" y="643" fill="#FFFFFF" font-family="sans-serif" font-size="28" font-weight="700">録音を開始</text>
+  <text x="321" y="729" fill="#829086" font-family="sans-serif" font-size="19">タップして録音をはじめます</text>
+
+  <path d="M883 443c28-42 28-94 0-136M939 477c47-70 47-156 0-226M995 512c66-99 66-221 0-320" stroke="#8DBA98" stroke-width="15" stroke-linecap="round" opacity=".72"/>
+  <path d="M1398 443c-28-42-28-94 0-136M1342 477c-47-70-47-156 0-226M1286 512c-66-99-66-221 0-320" stroke="#8DBA98" stroke-width="15" stroke-linecap="round" opacity=".72"/>
+
+  <circle cx="1140" cy="420" r="150" fill="#E7F1E6"/>
+  <circle cx="1140" cy="420" r="116" fill="#FFFDF8" stroke="#B8D3BA" stroke-width="6"/>
+  <rect x="1083" y="316" width="114" height="154" rx="57" fill="url(#mic)"/>
+  <path d="M1050 414v12a90 90 0 0 0 180 0v-12" stroke="#4F9675" stroke-width="15" stroke-linecap="round"/>
+  <path d="M1140 516v39M1095 555h90" stroke="#4F9675" stroke-width="15" stroke-linecap="round"/>
+  <path d="M1120 355v41M1160 355v41" stroke="#FFE4D9" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="1018" cy="301" r="11" fill="#E8B96E"/>
+  <path d="m1018 275 5 15 15 5-15 5-5 15-5-15-15-5 15-5 5-15Z" fill="#E8B96E"/>
+  <circle cx="1268" cy="529" r="8" fill="#E98775"/>
+  <path d="m1268 501 5 16 16 5-16 5-5 16-5-16-16-5 16-5 5-16Z" fill="#E98775"/>
+  <path d="M936 685c42-30 83-30 125 0s83 30 125 0 83-30 125 0" stroke="#78AE88" stroke-width="8" stroke-linecap="round" opacity=".65"/>
+  <circle cx="893" cy="650" r="7" fill="#E98775"/>
+  <circle cx="1378" cy="690" r="9" fill="#E8B96E"/>
+</svg>

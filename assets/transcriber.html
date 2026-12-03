@@ -28,7 +28,7 @@
     }
 
     main {
-      width: min(720px, 100% - 32px);
+      width: min(920px, 100% - 32px);
       margin: 32px auto;
     }
 
@@ -135,15 +135,16 @@
     }
 
     #summary {
-      margin: 16px 0 0;
-      padding: 14px;
+      min-height: 280px;
+      margin: 20px 0 0;
+      padding: 24px;
       border: 1px solid var(--line);
-      border-radius: 8px;
+      border-radius: 12px;
       background: var(--green-soft);
       color: var(--ink);
       font: inherit;
-      font-size: 15px;
-      line-height: 1.8;
+      font-size: clamp(17px, 2.2vw, 20px);
+      line-height: 2;
       white-space: pre-wrap;
     }
 
@@ -159,6 +160,7 @@
       .panel { padding: 16px; }
       #status { width: 100%; margin-left: 0; }
       #transcript { min-height: 220px; }
+      #summary { min-height: 240px; padding: 18px; }
     }
   </style>
 </head>
@@ -180,11 +182,11 @@
       <div class="toolbar" style="margin: 12px 0 0">
         <button id="copy" type="button">コピー</button>
         <button id="clear" type="button" aria-label="文字起こしと要約を消去">文字起こしを消去</button>
-        <button id="summarize" class="primary" type="button">AIで要約</button>
+        <button id="summarize" class="primary" type="button">要約する</button>
       </div>
       <p id="summary-status" class="privacy" role="status" aria-live="polite"></p>
-      <pre id="summary" hidden aria-label="AI要約結果"></pre>
-      <p class="privacy">録音停止後、音声をGoogle Geminiへ送信して高精度な文字起こしを行います。AI要約では文字起こしテキストもGoogleへ送信されます。録音は停止後に再生・ダウンロードできます。</p>
+      <pre id="summary" hidden aria-label="要約結果"></pre>
+      <p class="privacy">段落ごとに分けて要約します。要約はAPIキーなしでも端末サーバー上で作成でき、APIキーが設定されている場合はOpenAIで要約します。録音は停止後に再生・ダウンロードできます。</p>
     </section>
   </main>
   <script>
@@ -412,7 +414,8 @@
         if (!response.ok) throw new Error(result.detail || "要約に失敗しました");
         summaryOutput.textContent = result.summary;
         summaryOutput.hidden = false;
-        summaryStatus.textContent = "要約ができました";
+        const provider = result.provider === "openai" ? "OpenAI" : "ローカル";
+        summaryStatus.textContent = `${result.paragraph_count}段落を${provider}で要約しました`;
       } catch (error) {
         summaryStatus.textContent = error.message || "要約に失敗しました";
       } finally {
